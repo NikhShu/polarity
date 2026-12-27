@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.vite/
+coverage/
+*.local
+.DS_Store
+.omo/
+.kiro/
+POLARITY_Game_Development_Guide.md
+POLARITY_Pre_Deployment_Checklist.md
